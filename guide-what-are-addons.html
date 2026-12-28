@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Learn what Minecraft Bedrock add-ons are, how behavior packs and resource packs differ, and what .mcaddon and .mcpack files mean.">
+<link rel="canonical" href="https://www.keenobedrockmods.com/guide-what-are-addons.html">
+<title>What Are Minecraft Bedrock Add-Ons? | Keeno Bedrock Mods</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#161d38;--panel:#202a52;--ink:#eef0f8;--muted:#a9b2d6;--gold:#f2b632;--edge:#0b1024;--head:'Press Start 2P',monospace;--body:'Barlow',system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 var(--body)}
+a{color:var(--gold)}
+.wrap{max-width:780px;margin:0 auto;padding:0 20px}
+header{background:var(--panel);border-bottom:3px solid var(--edge);padding:14px 0}
+header a{font-family:var(--head);font-size:13px;color:var(--ink);text-decoration:none}
+h1{font-family:var(--head);font-size:clamp(18px,3.4vw,26px);line-height:1.5;margin:36px 0 8px;font-weight:400}
+h2{font-family:var(--head);font-size:13px;line-height:1.6;margin:34px 0 10px;color:var(--gold);font-weight:400}
+p,li{color:var(--muted)}
+li{margin:6px 0}
+.updated{color:var(--muted);font-size:15px}
+footer{margin:48px 0 40px;font-size:14px;color:var(--muted)}
+.updated{margin:0 0 18px}
+h3{font-family:var(--head);font-size:12px;line-height:1.7;margin:22px 0 6px;font-weight:400}
+code{background:#121833;padding:1px 6px;border:1px solid var(--edge);color:var(--ink)}
+.cta{background:var(--panel);border:3px solid var(--edge);box-shadow:4px 4px 0 var(--edge);padding:16px 20px;margin:30px 0}
+.cta a.b{display:inline-block;background:var(--gold);color:#241a00;font-weight:600;text-decoration:none;padding:8px 16px;border:3px solid var(--edge);box-shadow:3px 3px 0 var(--edge);margin-top:6px}
+.rel li{margin:8px 0}
+nav.top{display:flex;gap:18px;flex-wrap:wrap;margin-top:8px}
+nav.top a{color:var(--muted);font-size:15px;text-decoration:none}
+nav.top a:hover{color:var(--gold)}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a href="index.html">&larr; Keeno Bedrock Mods</a><nav class="top"><a href="index.html">Mods</a><a href="guides.html">Guides</a><a href="about.html">About</a><a href="help.html">Install help</a></nav></div></header>
+<main class="wrap">
+<h1>What are Minecraft Bedrock add-ons?</h1>
+<p class="updated">A beginner's guide · about 5 minutes</p>
+<p>If you play Minecraft on Windows, a phone, a tablet or a console, you are playing Bedrock Edition. Players often hear about "mods" from Java Edition, but Bedrock works differently. Instead of mods, Bedrock uses add-ons: packs of files that change how the game looks and behaves. This guide explains what add-ons are, what is inside them, and what you can expect from them.</p>
+<h2>Add-ons are made of packs</h2>
+<p>An add-on is built from one or two kinds of packs. Each pack is a folder of files that Minecraft reads when a world loads.</p>
+<ul>
+<li><strong>Behavior packs</strong> change how things work. They can add new items, blocks and creatures, change how mobs act, edit recipes and loot, and run scripts that add new game rules.</li>
+<li><strong>Resource packs</strong> change how things look and sound. They hold textures, models, animations, sounds and text. A resource pack is what gives a new item its picture.</li>
+</ul>
+<p>Most add-ons that bring new content come with both, because a new item needs behavior (what it does) and a resource (what it looks like). That is why install steps usually ask you to switch on two packs.</p>
+<h2>What the file names mean</h2>
+<ul>
+<li><code>.mcpack</code> is a single pack, either behavior or resource.</li>
+<li><code>.mcaddon</code> is a bundle that can hold several packs, so one tap installs everything.</li>
+<li><code>.mcworld</code> is a whole world, often used for backups or for sharing maps.</li>
+<li><code>.mctemplate</code> is a world template.</li>
+</ul>
+<p>Under the hood these are ordinary zip files with a special ending. Opening one on a device that has Minecraft installed makes the game import it.</p>
+<h2>How add-ons differ from Java mods</h2>
+<p>Java Edition mods can change almost anything because they run as program code inside the game. Bedrock add-ons are mostly data that the game reads, plus an official scripting system that lets creators write logic in JavaScript. This approach is safer and works on more devices, but it has limits. Some big changes from Java mods, such as brand-new dimensions or fully custom menus, are hard or impossible to copy exactly. When you see a Bedrock add-on inspired by a Java mod, expect something that captures the idea, not a perfect copy.</p>
+<h2>Experiments and toggles</h2>
+<p>New add-on features sometimes depend on parts of the game that Mojang still labels as experimental. In those cases you switch on the matching option under <em>Experiments</em> when you create or edit a world. Turning experiments on can disable achievements in that world, so many players keep a separate world for add-ons. A good add-on page tells you which toggles it needs.</p>
+<h2>Add-ons from websites and the Marketplace</h2>
+<p>The in-game Marketplace sells add-ons that Minecraft installs for you, including on consoles. Add-ons from websites, like the ones on this site, are installed by opening the file. That works on Windows, Android, iPhone and iPad. Most consoles do not let you import files, so website add-ons usually will not work there.</p>
+<h2>Check these before you install</h2>
+<ul>
+<li>Which Minecraft version the add-on was made for.</li>
+<li>Whether it needs experimental toggles or another add-on.</li>
+<li>What other players say in the comments.</li>
+<li>That you have a backup of your world. <a href="guide-backup-worlds.html">Here is how to make one.</a></li>
+</ul>
+<p>When you are ready, our <a href="guide-install-addons.html">install guide</a> walks you through the steps.</p>
+<h2>More guides</h2><ul class="rel"><li><a href="guide-install-addons.html">How to Install Add-Ons on Windows, Android and iPhone</a></li><li><a href="guide-backup-worlds.html">How to Back Up Your Minecraft Bedrock Worlds</a></li><li><a href="guide-fix-addon-problems.html">Fixing Common Add-On Problems</a></li><li><a href="guide-download-safely.html">How to Download Add-Ons Safely</a></li></ul><div class="cta"><strong>Ready to try an add-on?</strong><br>Browse free add-ons for Minecraft Bedrock Edition. No account is needed to download.<br><a class="b" href="index.html">Browse the mods</a></div>
+<footer><a href="index.html">Home</a> · <a href="guides.html">Guides</a> · <a href="about.html">About</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms &amp; Takedowns</a> · <a href="help.html">Install guide &amp; FAQ</a><br>Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</footer>
+</main>
+<script src="site-config.js"></script>
+<script>
+const CONTACT = (window.SITE && SITE.contact) || "YOUR_CONTACT_EMAIL";
+document.querySelectorAll(".contact").forEach(e => { e.textContent = CONTACT; if (e.tagName === "A") e.href = "mailto:" + CONTACT; });
+</script>
+</body>
+</html>

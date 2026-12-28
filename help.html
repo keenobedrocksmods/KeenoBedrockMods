@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install Guide and FAQ – Keeno Bedrock Mods</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#161d38;--panel:#202a52;--ink:#eef0f8;--muted:#a9b2d6;--gold:#f2b632;--edge:#0b1024;--head:'Press Start 2P',monospace;--body:'Barlow',system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 var(--body)}
+a{color:var(--gold)}
+.wrap{max-width:780px;margin:0 auto;padding:0 20px}
+header{background:var(--panel);border-bottom:3px solid var(--edge);padding:14px 0}
+header a{font-family:var(--head);font-size:13px;color:var(--ink);text-decoration:none}
+h1{font-family:var(--head);font-size:clamp(18px,3.4vw,26px);line-height:1.5;margin:36px 0 8px;font-weight:400}
+h2{font-family:var(--head);font-size:13px;line-height:1.6;margin:34px 0 10px;color:var(--gold);font-weight:400}
+p,li{color:var(--muted)}
+li{margin:6px 0}
+.updated{color:var(--muted);font-size:15px}
+footer{margin:48px 0 40px;font-size:14px;color:var(--muted)}
+details{background:var(--panel);border:3px solid var(--edge);padding:10px 16px;margin:12px 0}
+summary{cursor:pointer;font-weight:600;color:var(--ink)}
+details p{margin:10px 0 4px}
+ol{padding-left:22px}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a href="index.html">&larr; Keeno Bedrock Mods</a></div></header>
+<main class="wrap">
+<h1>Install guide and FAQ</h1>
+<p class="updated">How to get a mod working in Minecraft Bedrock Edition</p>
+
+<h2>How to install a mod</h2>
+<ol>
+  <li><strong>Back up your world.</strong> In Minecraft, edit your world and use the copy or export option first.</li>
+  <li><strong>Download the mod</strong> from its page on this site. Some mods come as one file (<code>.mcaddon</code>), and some as a behavior pack and a resource pack (<code>.mcpack</code>). Download both if there are two.</li>
+  <li><strong>Open the file.</strong> Tap it on your phone or double-click it on your computer. Minecraft starts and shows that it is importing the pack.</li>
+  <li><strong>Add it to a world.</strong> Create a new world or edit an existing one, open <em>Add-ons</em> (or <em>Behavior Packs</em> and <em>Resource Packs</em>), and activate the pack or packs.</li>
+  <li><strong>Check Experiments.</strong> Some mods need extra settings switched on under <em>Experiments</em>. The mod's page says if it does.</li>
+  <li><strong>Start the world</strong> and look for the mod's new items and blocks.</li>
+</ol>
+
+<h2>Which devices work</h2>
+<p>Opening add-on files works on Minecraft for Windows, Android and iPhone or iPad. Consoles do not let you import add-on files this way, but you can still play these mods on a console through a Realm. <a href="guide-install-addons.html#consoles">See the console and Realms steps</a>.</p>
+
+<h2>Frequently asked questions</h2>
+<details><summary>Do I need an account to download?</summary><p>No. Free mods download without an account. An account is only needed to comment, send bug reports or suggestions, or vote on mod requests.</p></details>
+<details><summary>Is everything really free?</summary><p>Yes, every mod on this site is free to download. Mods that are still being built are shown with an "In development" label until they are ready.</p></details>
+<details><summary>The file will not open or Minecraft does not start.</summary><p>Make sure Minecraft is installed on the same device. On a phone, open the file from your Downloads folder with Minecraft. On a computer, right-click the file, choose Open with, and pick Minecraft. If your browser says the file is not commonly downloaded, choose Keep.</p></details>
+<details><summary>The mod is installed but nothing changed in my world.</summary><p>Check that the pack is activated for that world, and that any needed Experiments are switched on. Behavior packs add the new features, and resource packs add the looks, so you usually need both active.</p></details>
+<details><summary>My world crashes or acts strangely.</summary><p>Close Minecraft, turn the pack off in that world, and restore your backup if needed. Then please report it so it can be fixed.</p></details>
+<details><summary>A mod stopped working after a Minecraft update.</summary><p>Updates can break add-ons. Report it, and check the mod's page for a newer version and its changelog.</p></details>
+<details><summary>How do I uninstall a mod?</summary><p>Edit your world, open its Add-ons list, and remove the pack. To delete it completely, go to Settings, then Storage, and delete the pack from your list.</p></details>
+<details><summary>Can I use several mods together?</summary><p>Often yes, but two mods that change the same thing can clash. If something breaks, remove the newest one first.</p></details>
+<details><summary>How do I report a bug or suggest a mod?</summary><p>Open the site, go to the <strong>Feedback</strong> tab, and send a message. You need a free account. Tell me what you did, what you expected, what happened, and your Minecraft version and device.</p></details>
+<details><summary>Can I use these in my videos or on my server?</summary><p>Videos are welcome. Please credit the mod and link to this site. Please do not re-upload the files, but share the link instead.</p></details>
+
+<p><a href="index.html#feedback">Still stuck? Send a bug report &rarr;</a></p>
+
+<footer><a href="index.html">Home</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms &amp; Takedowns</a> · <a href="help.html">Install guide &amp; FAQ</a><br>Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</footer>
+</main>
+<script src="site-config.js"></script>
+<script>
+const CONTACT = (window.SITE && SITE.contact) || "YOUR_CONTACT_EMAIL";
+document.querySelectorAll(".contact").forEach(e => { e.textContent = CONTACT; if (e.tagName === "A") e.href = "mailto:" + CONTACT; });
+</script>
+</body>
+</html>
