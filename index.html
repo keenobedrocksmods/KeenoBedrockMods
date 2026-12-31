@@ -841,7 +841,7 @@ footer::before{content:"";position:absolute;left:0;right:0;top:0;height:22px;bac
 <h2>How long we keep data</h2>
 <p>We keep account data while your account exists. Anonymous download counts are kept as totals. If you ask us to delete your account, we remove your email and account details; comments you posted can be deleted too if you ask.</p>
 
-<h2>Your choices and rights</h2>
+<h2 id="your-choices">Your choices and rights</h2>
 <p>You can ask us to show you the data we hold about you, correct it, delete it, or remove you from the email list. Depending on where you live, you may have more rights, such as the right to object to processing or to complain to your local data protection authority. Contact us using the email below.</p>
 
 <h2>Children</h2>
@@ -1152,7 +1152,7 @@ footer::before{content:"";position:absolute;left:0;right:0;top:0;height:22px;bac
   <div class="wrap">
     <p>Downloads are counted. If you make an account, your email and downloads are stored to run it. If you join the email list, we only use your email to tell you about new mods.</p>
     <p id="footSocial"></p>
-    <p><a href="privacy.html" data-doc="privacy">Privacy Policy</a> · <a href="terms.html" data-doc="terms">Terms &amp; Takedowns</a> · <a href="help.html" data-doc="help">Install guide &amp; FAQ</a> · <a href="guides.html">Guides</a> · <a href="about.html">About</a> · <a href="#" id="privSettings">Privacy settings</a></p>
+    <p><a href="privacy.html" data-doc="privacy">Privacy Policy</a> · <a href="terms.html" data-doc="terms">Terms &amp; Takedowns</a> · <a href="help.html" data-doc="help">Install guide &amp; FAQ</a> · <a href="guides.html">Guides</a> · <a href="about.html">About</a> · <a href="privacy.html#your-choices" id="privSettings">Privacy settings</a></p>
     <p>Mods are free, provided "as is", and may contain bugs. Back up your worlds before installing.</p>
     <p>Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p>
     <p>© <span id="yr"></span> <span id="siteName2"></span></p>
@@ -2664,11 +2664,23 @@ $("#subForm").addEventListener("submit", async e => {
   }
   say(out, "You are on the list!", true); $("#subEmail").value = "";
 });
-$("#privSettings").addEventListener("click", e => {
-  e.preventDefault();
-  if (window.googlefc && googlefc.showRevocationMessage){ googlefc.callbackQueue = googlefc.callbackQueue || []; googlefc.callbackQueue.push(googlefc.showRevocationMessage); }
-  else openDoc("privacy");
-});
+/* Privacy settings: reopen Google's consent message when it is on (AdSense Privacy & messaging),
+   otherwise show the "Your choices" part of the privacy policy. */
+function openPrivacyChoices(){
+  const fc = window.googlefc;
+  if (fc && typeof fc.showRevocationMessage === "function"){ fc.showRevocationMessage(); return; }
+  if (!openDoc("privacy", "#your-choices")) location.href = "privacy.html#your-choices";
+}
+$("#privSettings").addEventListener("click", e => { e.preventDefault(); openPrivacyChoices(); });
+/* Other pages link here as index.html#privacy-settings. Wait for Google's consent tool to be ready, if it loads. */
+if (location.hash === "#privacy-settings"){
+  history.replaceState(null, "", location.pathname + location.search);
+  let done = false;
+  window.googlefc = window.googlefc || {};
+  googlefc.callbackQueue = googlefc.callbackQueue || [];
+  googlefc.callbackQueue.push(() => { if (done) return; done = true; openPrivacyChoices(); });
+  setTimeout(() => { if (done) return; done = true; openPrivacyChoices(); }, 3000);
+}
 $("#authForm").addEventListener("submit", e => e.preventDefault());
 $("#signupBtn").addEventListener("click", async () => {
   const msg = $("#authMsg");
