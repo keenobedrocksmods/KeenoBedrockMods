@@ -13,7 +13,7 @@ import html, json, os, re
 SITE = "https://www.keenobedrockmods.com"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "mods")
-TODAY = "2026-12-31"
+TODAY = "2027-01-02"
 
 STATIC_PAGES = ["", "guides.html", "about.html", "help.html", "privacy.html", "terms.html",
                 "guide-what-are-addons.html", "guide-install-addons.html", "guide-backup-worlds.html",
